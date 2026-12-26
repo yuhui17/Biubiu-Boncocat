@@ -1,0 +1,117 @@
+{
+ "Version": 3,
+ "Parameters": [
+  {
+   "Id": "ParamAngleX",
+   "GroupId": "",
+   "Name": "ParamAngleX"
+  },
+  {
+   "Id": "ParamAngleY",
+   "GroupId": "",
+   "Name": "ParamAngleY"
+  },
+  {
+   "Id": "ParamAngleZ",
+   "GroupId": "",
+   "Name": "ParamAngleZ"
+  },
+  {
+   "Id": "ParamMouseX",
+   "GroupId": "",
+   "Name": "ParamMouseX"
+  },
+  {
+   "Id": "ParamMouseY",
+   "GroupId": "",
+   "Name": "ParamMouseY"
+  },
+  {
+   "Id": "CatParamLeftHandDown",
+   "GroupId": "",
+   "Name": "CatParamLeftHandDown"
+  },
+  {
+   "Id": "CatParamRightHandDown",
+   "GroupId": "",
+   "Name": "CatParamRightHandDown"
+  },
+  {
+   "Id": "ParamMouseLeftDown",
+   "GroupId": "",
+   "Name": "ParamMouseLeftDown"
+  },
+  {
+   "Id": "ParamMouseRightDown",
+   "GroupId": "",
+   "Name": "ParamMouseRightDown"
+  },
+  {
+   "Id": "ParamEyeLOpen",
+   "GroupId": "",
+   "Name": "ParamEyeLOpen"
+  },
+  {
+   "Id": "ParamEyeROpen",
+   "GroupId": "",
+   "Name": "ParamEyeROpen"
+  },
+  {
+   "Id": "ParamBreath",
+   "GroupId": "",
+   "Name": "ParamBreath"
+  },
+  {
+   "Id": "ParamPaw",
+   "GroupId": "",
+   "Name": "ParamPaw"
+  },
+  {
+   "Id": "ParamBob",
+   "GroupId": "",
+   "Name": "ParamBob"
+  },
+  {
+   "Id": "ParamClickL",
+   "GroupId": "",
+   "Name": "ParamClickL"
+  },
+  {
+   "Id": "ParamClickR",
+   "GroupId": "",
+   "Name": "ParamClickR"
+  },
+  {
+   "Id": "ParamClickDip",
+   "GroupId": "",
+   "Name": "ParamClickDip"
+  },
+  {
+   "Id": "ParamEar",
+   "GroupId": "",
+   "Name": "ParamEar"
+  },
+  {
+   "Id": "ParamLid",
+   "GroupId": "",
+   "Name": "ParamLid"
+  },
+  {
+   "Id": "ParamShades",
+   "GroupId": "",
+   "Name": "ParamShades"
+  },
+  {
+   "Id": "ParamRage",
+   "GroupId": "",
+   "Name": "ParamRage"
+  }
+ ],
+ "ParameterGroups": [],
+ "Parts": [
+  {
+   "Id": "PartHabi",
+   "Name": "Habi"
+  }
+ ]
+}
